@@ -1,7 +1,6 @@
 return {
     misc = {
         v_text = {
-            -- localize{type='text'} returns after the FIRST line, so one entry per rule row
             ch_c_pin_sandbox       = { "Training for Ante 39 goals" },
             ch_c_pin_ensign        = { "{C:attention}Chips/Mult{} operator becomes {C:chips,s:1.5}+{}" },
             ch_c_pin_commander     = { "{C:attention}Chips/Mult{} operator becomes {C:dark_edition}^{}" },
