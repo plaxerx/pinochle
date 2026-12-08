@@ -11,6 +11,13 @@ return {
     },
     descriptions = {
         Sleeve = {
+            sleeve_pin_prismatic_locked = {
+                name = "Locked",
+                text = {
+                    "Unlock every other",
+                    "{C:attention}vanilla sleeve{}",
+                },
+            },
             sleeve_pin_prismatic_alt = {
                 name = "Prismatic Sleeve",
                 text = {
